@@ -1,9 +1,11 @@
+package com.drawingmvc.model;
+
 import java.io.*;
 import java.awt.*;
-
-public abstract class Item implements Serializable {
-  //protected static 
-  //public static void setUIContext(UIContext uiContext) {
+ 
+  bl ic abstract class Item implements Serializable {
+  // otected static 
+  // public static void setUIContext(UIContext uiContext) {
   //  Item.uiContext = uiContext;
   //}
   public abstract boolean includes(Point point);
@@ -13,8 +15,8 @@ public abstract class Item implements Serializable {
     double yDifference = point1.getY() - point2.getY();
     return ((double) (Math.sqrt(xDifference * xDifference + yDifference * yDifference)));
   }
-
-  public abstract void render(UIContext uiContext);
+ 
+  pu blic abstract void render(UIContext uiContext);
   //uiContext.draw(this);
   //}
 

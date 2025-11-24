@@ -1,5 +1,7 @@
+package com.drawingmvc;
+
 public class DrawingProgram {
-  public static void main(String[] args){
+  public static void main(String[] args) {
     Model model = new Model();
     UndoManager undoManager = new UndoManager();
     UndoManager.setModel(model);
